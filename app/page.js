@@ -19,7 +19,11 @@ export default async function Page() {
   const data = await fetchPokemon(12);
 
   return (
-    <main className="p-6 space-y-6">
+    <main className="w-full space-y-8">
+      <div className="text-center mb-8">
+        <h1 className="text-5xl font-bold text-white mb-2">Pokémon Dashboard</h1>
+        <p className="text-gray-400 text-lg">Explore and discover Pokémon stats and information</p>
+      </div>
       <ClientWrapper data={data} />
     </main>
   );

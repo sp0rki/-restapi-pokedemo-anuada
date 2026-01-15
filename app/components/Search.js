@@ -12,7 +12,7 @@ export default function Search({ onSearch }) {
         setValue(e.target.value);
         onSearch(e.target.value.toLowerCase());
       }}
-      className="border p-2 rounded w-full mb-4"
+      className="border border-gray-700 p-3 rounded-lg w-full mb-4 bg-zinc-900 text-white placeholder-gray-500 focus:outline-none focus:border-gray-500 focus:ring-2 focus:ring-gray-600"
     />
   );
 }

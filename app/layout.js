@@ -9,9 +9,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>
+      <body className="bg-gradient-to-br from-black via-zinc-950 to-black m-0 p-0">
         <Navbar />
-        <main className="min-h-screen bg-gray-100 p-6">
+        <main className="min-h-screen w-full p-8">
           {children}
         </main>
       </body>
